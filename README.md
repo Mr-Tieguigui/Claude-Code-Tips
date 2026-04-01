@@ -1,4 +1,5 @@
-# Claude Code Restored Source
+# Claude Code Tips
+
 
 一个面向学习研究、架构分析与二次开发的 Claude Code 恢复版源码分享仓库。
 
